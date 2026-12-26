@@ -44,3 +44,7 @@ Browser-এ <http://localhost:9000> খুললে এই JSON দেখতে 
 
 1. bun add -d -E @biomejs/biome | Biome use for format code
 2. bunx biome init
+3. bun add -E drizzle-orm@rc  |  install drizzle
+4. bun add pg
+5. bun add -d -E drizzle-kit@rc
+6. bun add -d @types/pg
