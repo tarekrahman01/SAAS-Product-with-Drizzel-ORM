@@ -12,4 +12,4 @@ const main = async () => {
     await db.$client.end()
   }
 };
-main()
+main() 

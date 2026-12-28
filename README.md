@@ -42,12 +42,14 @@ Browser-এ <http://localhost:9000> খুললে এই JSON দেখতে 
 
 ## For project setup
 
-1. bun add -d -E @biomejs/biome | Biome use for format code
+1. bun add -d -E @biomejs/biome   -> Biome use for format code
 2. bunx biome init
-3. bun add -E drizzle-orm@rc  |  install drizzle
+3. bun add -E drizzle-orm@rc   -> install drizzle
 4. bun add pg
 5. bun add -d -E drizzle-kit@rc
 6. bun add -d @types/pg
 
 7. bun run db:generate   -> for generate Sqn-Ldr
 8. bun run db:migrate    -> now create table in db
+
+9. bun run db:studio     -> open drizzle studio
