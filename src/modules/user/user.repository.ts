@@ -2,8 +2,6 @@ import { eq } from "drizzle-orm";
 import { db } from "../../db/index";
 import { usersTable } from "../../db/schema/user";
 
-
-
 //================ create a user ================ //
 export const create = async (data: NewUser) => {
   const [user] = await db.insert(usersTable).values(data).returning();
@@ -20,6 +18,26 @@ export const create = async (data: NewUser) => {
 //     data: user,
 //   });
 // });
+
+//================ update a user ================ //
+export const update = async (id: number, data: Partial<NewUser>) => {
+  const [user] = await db
+    .update(usersTable)
+    .set(data)
+    .where(eq(usersTable.id, id))
+    .returning();
+
+  return user;
+};
+
+//================ update a user ================ //
+export const remove = async (id: number) => {
+  const [user] = await db
+    .delete(usersTable)
+    .where(eq(usersTable.id, id))
+    .returning();
+  return user;
+};
 
 //================ get all user data ================ //
 export const findAll = () => {
