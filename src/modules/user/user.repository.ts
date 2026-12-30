@@ -1,6 +1,6 @@
 import { eq } from "drizzle-orm";
 import { db } from "../../db/index";
-import { usersTable } from "../../db/schema/user";
+import {type NewUser, usersTable } from "../../db/schema/user";
 
 //================ create a user ================ //
 export const create = async (data: NewUser) => {
