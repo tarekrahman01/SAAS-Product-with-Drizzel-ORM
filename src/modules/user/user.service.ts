@@ -50,4 +50,6 @@ const updateUser = async (id: number, payload: Partial<NewUser>) => {
   return { ok: true as const, data: update };
 };
 
-
+export const deletUser = (id: number) => {
+  return userRepository.remove(id);
+};
