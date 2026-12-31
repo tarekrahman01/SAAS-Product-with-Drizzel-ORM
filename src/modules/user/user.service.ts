@@ -1,6 +1,6 @@
 import type { NewUser } from "../../db/schema/user";
 import * as userRepository from "./user.repository";
-import { update } from "./user.repository";
+
 
 export const createUser = async (payload: NewUser) => {
   const existing = await userRepository.findByEmail(payload.email);
@@ -19,7 +19,7 @@ export const getUserById = (id: number) => {
   return userRepository.findById(id);
 };
 
-const updateUser = async (id: number, payload: Partial<NewUser>) => {
+export const updateUser = async (id: number, payload: Partial<NewUser>) => {
   const existing = await userRepository.findById(id);
   if (!existing) {
     return {
