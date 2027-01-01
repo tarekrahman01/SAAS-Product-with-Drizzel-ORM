@@ -20,7 +20,7 @@ export const getAllUsers = async (_req: Request, res: Response) => {
   res.status(200).json({
     success: true,
     message: "Users retrieved successfully",
-    data: users,
+    data: users,  
   });
 };
 
